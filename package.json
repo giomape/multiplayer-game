@@ -1,0 +1,15 @@
+{
+  "name": "multiplayer-snake-game",
+  "version": "1.0.0",
+  "description": "A minimal 2-player real-time multiplayer Snake game built with Node.js WebSocket server and vanilla JavaScript client",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "keywords": ["websocket", "game", "multiplayer", "snake", "realtime"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
